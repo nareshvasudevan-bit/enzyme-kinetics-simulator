@@ -82,3 +82,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+# enzyme-kinetics-simulator
+Python tool to simulate Michaelis–Menten enzyme kinetics with noise/outliers and fit Km/Vmax with validation tests.
